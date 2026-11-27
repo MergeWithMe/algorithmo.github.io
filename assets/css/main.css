@@ -201,6 +201,45 @@ a {
   color: var(--text);
 }
 
+/* bouncing ball, same orange as the i-dot: tells people the page goes on */
+.scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: calc(1.75rem + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem 0.5rem;
+  translate: -50% 0;
+  color: var(--muted);
+  transition: opacity 0.4s ease, color 0.2s ease;
+  animation: fade-in 0.8s ease-out 1.6s both;
+}
+
+.scroll-cue:hover {
+  color: var(--text);
+}
+
+.scroll-cue.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scroll-cue-ball {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: var(--orange);
+  transform-origin: 50% 100%;
+  animation: hop 1.5s cubic-bezier(0.3, 0, 0.7, 1) 2.2s infinite;
+}
+
+.scroll-cue-arrow {
+  width: 1.25rem;
+  height: auto;
+  animation: nudge 1.5s ease-in-out 2.2s infinite;
+}
+
 /* ------------------------------------------------------------------ products */
 
 .products {
@@ -632,6 +671,37 @@ a {
   45%,
   55% {
     transform: scaleY(0.08);
+  }
+}
+
+@keyframes hop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1.18, 0.82);
+  }
+  12% {
+    transform: translateY(0) scale(1, 1);
+    animation-timing-function: cubic-bezier(0, 0, 0.6, 1);
+  }
+  45% {
+    transform: translateY(-1.1rem) scale(0.94, 1.08);
+    animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
+  }
+  88% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes nudge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  88% {
+    transform: translateY(0);
+  }
+  94% {
+    transform: translateY(3px);
   }
 }
 

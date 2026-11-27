@@ -1,3 +1,12 @@
+// Scroll cue: fade it out once the visitor has started scrolling.
+(() => {
+  const cue = document.querySelector(".scroll-cue");
+  if (!cue) return;
+  const update = () => cue.classList.toggle("is-hidden", window.scrollY > 60);
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+})();
+
 // The owl in the hero logo: looks at the orange i-dot by default,
 // follows the pointer on devices with a mouse, and blinks now and then.
 (() => {
