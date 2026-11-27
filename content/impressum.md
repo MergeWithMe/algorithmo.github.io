@@ -1,41 +1,39 @@
 ---
-title: 'Impressum'
-description: 'Rechtliche Informationen und Impressum für Algorithmo GmbH. Anbieterkennzeichnung, Kontaktdaten und Handelsregistereintrag.'
-layout: 'single'
-keywords:
-  - "Impressum Algorithmo"
-  - "rechtliche Informationen"
-  - "Handelsregister Düsseldorf"
-  - "Algorithmo GmbH Kontakt"
+title: "Impressum"
+description: "Impressum der Algorithmo GmbH, Düsseldorf."
+url: "/impressum/"
+lang: "de"
+alt:
+  url: "/legal-notice/"
+  label: "English version"
 ---
 
-## Anbieterkennzeichnung
+## Diensteanbieter
 
-**Algorithmo GmbH**
-Haus-Endt-Str. 90
-40593 Düsseldorf
+Algorithmo GmbH<br>
+Haus-Endt-Str. 90<br>
+40593 Düsseldorf<br>
 Deutschland
 
-**Vertretungsberechtiger Geschäftsführer:**
+## Vertreten durch
+
 Dr. Daniel Cagara
 
-**Kontakt:**
-Telefon: +49 151 54117171
-E-Mail: daniel@algorithmo.de
+## Kontakt
 
-**Registereintrag:**
-Eintragung im Handelsregister
-Registergericht: Amtsgericht Düsseldorf
+Telefon: [+49 211 94624337](tel:+4921194624337)<br>
+E-Mail: [hello@algorithmo.de](mailto:hello@algorithmo.de)
+
+## Registereintrag
+
+Registergericht: Amtsgericht Düsseldorf<br>
 Registernummer: HRB 111540
 
-**Umsatzsteuer-ID:**
-Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:
-[Pending - beantragt]
+## Umsatzsteuer-ID
 
----
+DE460084747<br>
+Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz
 
-## Streitschlichtung
+## Verbraucherstreitbeilegung
 
-Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.
-
-Unser Unternehmen ist gemäß den gesetzlichen Bestimmungen vom Anwendungsbereich der Barrierefreiheitsanforderungen und somit von der Pflicht zur Erstellung und Bereitstellung einer Barrierefreiheitserklärung ausgenommen.
+Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.

@@ -1,0 +1,44 @@
+{{- $title := cond .IsHome (printf "%s — %s" site.Title site.Params.tagline) (printf "%s — %s" .Title site.Title) -}}
+{{- $desc := .Description | default site.Params.description -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="theme-color" content="#0F0D26">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ "og.png" | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "favicon-32.png" | relURL }}" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="preload" href="{{ "fonts/outfit-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+
+{{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+{{- if .IsHome }}
+<script type="application/ld+json">
+{{- $org := dict
+  "@context" "https://schema.org"
+  "@type" "Organization"
+  "name" site.Params.company
+  "url" site.BaseURL
+  "logo" ("icon-512.png" | absURL)
+  "email" site.Params.email
+  "telephone" site.Params.phone
+  "address" (dict "@type" "PostalAddress" "streetAddress" site.Params.street "postalCode" "40593" "addressLocality" "Düsseldorf" "addressCountry" "DE")
+  "sameAs" (slice "https://signalhost.io" "https://usebecky.com" "https://frontdoor.dev" "https://instababe.io")
+}}
+{{ $org | jsonify | safeJS }}
+</script>
+{{- end }}

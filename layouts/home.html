@@ -1,8 +1,73 @@
+{{ define "bodyClass" }}is-home{{ end }}
+
 {{ define "main" }}
-  {{ $lang := .Site.Language.Lang }}
-  {{ $data := index .Site.Data $lang }}
-  {{ with $data.home.hero }}{{ if .enable }}{{ partial "blocks/home/hero.html" . }}{{ end }}{{ end }}
-  {{ with $data.home.services }}{{ if .enable }}{{ partial "blocks/home/services.html" . }}{{ end }}{{ end }}
-  {{ with $data.home.why }}{{ if .enable }}{{ partial "blocks/home/why.html" . }}{{ end }}{{ end }}
-  {{ with $data.home.cta }}{{ if .enable }}{{ partial "blocks/home/cta.html" . }}{{ end }}{{ end }}
+<header class="hero">
+  <div class="hero-stage">
+    <div class="hero-moon" aria-hidden="true"></div>
+    <h1 class="hero-logo">{{ (resources.Get "images/logo-hero.svg").Content | safeHTML }}</h1>
+  </div>
+  <p class="hero-line">{{ site.Params.tagline }}</p>
+  <nav class="hero-index" aria-label="Products">
+    <ul>
+      {{- range hugo.Data.projects }}
+      <li><a href="#{{ .slug }}">{{ .name }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>
+
+<main id="content" class="products">
+  <h2 class="products-title">Products</h2>
+
+  {{- range hugo.Data.projects }}
+  {{- $img := resources.Get (printf "images/projects/%s.jpg" .slug) }}
+  {{- $s := $img.Resize "960x webp q80" }}
+  {{- $m := $img.Resize "1600x webp q82" }}
+  {{- $l := $img.Resize "2400x webp q82" }}
+  <article class="plate" id="{{ .slug }}" style="--brand: {{ .color }}; --brand-2: {{ .color2 }};" aria-labelledby="{{ .slug }}-name">
+    <div class="plate-head">
+      <h3 class="plate-name" id="{{ .slug }}-name">{{ .name }}</h3>
+      <div class="plate-copy">
+        <p class="plate-summary">{{ .summary }}</p>
+        <p class="plate-meta">
+          <span class="status{{ if .soon }} is-soon{{ end }}"><span class="status-dot" aria-hidden="true"></span>{{ .status }}</span>
+          <a class="plate-link" href="{{ .url }}" rel="noopener" target="_blank">
+            Visit {{ .domain }}
+            <svg class="icon-out" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <a class="plate-shot" href="{{ .url }}" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+      <span class="browser">
+        <span class="browser-bar">
+          <span class="browser-url">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.6" fill="currentColor"/><path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            {{ .domain }}
+          </span>
+        </span>
+        <img src="{{ $m.RelPermalink }}"
+             srcset="{{ $s.RelPermalink }} 960w, {{ $m.RelPermalink }} 1600w, {{ $l.RelPermalink }} 2400w"
+             sizes="(min-width: 1320px) 1200px, 92vw"
+             width="{{ $m.Width }}" height="{{ $m.Height }}"
+             loading="lazy" decoding="async"
+             alt="">
+      </span>
+    </a>
+  </article>
+  {{- end }}
+</main>
+
+<section class="contact" aria-labelledby="contact-title">
+  <img class="contact-owl" src="{{ "favicon.svg" | relURL }}" width="72" height="72" alt="">
+  <h2 class="contact-title" id="contact-title">Questions, ideas or press?</h2>
+  <p class="contact-mail"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+  <p class="contact-phone"><a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></p>
+</section>
+{{ end }}
+
+{{ define "scripts" }}
+{{- $js := resources.Get "js/owl.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{ end }}

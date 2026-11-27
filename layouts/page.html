@@ -1,0 +1,19 @@
+{{ define "bodyClass" }}is-page{{ end }}
+
+{{ define "main" }}
+<header class="page-header">
+  <a class="page-home" href="{{ "/" | relURL }}" aria-label="Algorithmo, home">
+    <img src="{{ (resources.Get "images/logo.svg").RelPermalink }}" width="160" height="32" alt="Algorithmo">
+  </a>
+  {{- with .Params.alt }}
+  <a class="page-alt" href="{{ .url | relURL }}" hreflang="{{ if eq $.Params.lang "de" }}en{{ else }}de{{ end }}">{{ .label }}</a>
+  {{- end }}
+</header>
+
+<main id="content" class="page">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</main>
+{{ end }}

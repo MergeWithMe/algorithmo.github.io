@@ -1,0 +1,50 @@
+{{- $de := eq .Params.lang "de" -}}
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="{{ "/" | relURL }}" aria-label="Algorithmo, home">
+        <img src="{{ (resources.Get "images/logo.svg").RelPermalink }}" width="150" height="30" alt="Algorithmo">
+      </a>
+      <p>{{ site.Params.tagline }}</p>
+    </div>
+
+    <nav class="footer-col" aria-label="{{ if $de }}Produkte{{ else }}Products{{ end }}">
+      <h2>{{ if $de }}Produkte{{ else }}Products{{ end }}</h2>
+      <ul>
+        {{- range hugo.Data.projects }}
+        <li><a href="{{ .url }}" rel="noopener" target="_blank">{{ .name }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h2>{{ if $de }}Kontakt{{ else }}Contact{{ end }}</h2>
+      <ul>
+        <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+        <li><a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></li>
+      </ul>
+    </div>
+
+    <nav class="footer-col" aria-label="Legal">
+      <h2>{{ if $de }}Rechtliches{{ else }}Legal{{ end }}</h2>
+      <ul>
+        {{- if $de }}
+        <li><a href="{{ "/impressum/" | relURL }}">Impressum</a></li>
+        <li><a href="{{ "/datenschutz/" | relURL }}">Datenschutz</a></li>
+        <li><a href="{{ "/legal-notice/" | relURL }}" hreflang="en">Legal Notice (English)</a></li>
+        <li><a href="{{ "/privacy/" | relURL }}" hreflang="en">Privacy Policy (English)</a></li>
+        {{- else }}
+        <li><a href="{{ "/legal-notice/" | relURL }}">Legal Notice</a></li>
+        <li><a href="{{ "/privacy/" | relURL }}">Privacy Policy</a></li>
+        <li><a href="{{ "/impressum/" | relURL }}" hreflang="de">Impressum</a></li>
+        <li><a href="{{ "/datenschutz/" | relURL }}" hreflang="de">Datenschutz</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© {{ now.Year }} {{ site.Params.company }}. {{ if $de }}Alle Rechte vorbehalten.{{ else }}All rights reserved.{{ end }}</p>
+    <p>{{ if $de }}Mit <span class="heart" aria-label="Liebe">♥</span> gebaut in Deutschland{{ else }}Built with <span class="heart" aria-label="love">♥</span> in Germany{{ end }}</p>
+  </div>
+</footer>

@@ -1,0 +1,26 @@
+baseURL = "https://algorithmo.de/"
+locale = "en"
+title = "Algorithmo"
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[module.hugoVersion]
+  min = "0.156.0" # hugo.Data and the new template layout
+  extended = true
+
+[markup.goldmark.renderer]
+  unsafe = true # legal pages use <br> for address lines
+
+[params]
+  description = "Algorithmo builds and runs software products in Düsseldorf: SignalHost, usebecky, frontdoor.dev and instababe."
+  tagline = "Software products, built and run in Düsseldorf."
+  company = "Algorithmo GmbH"
+  email = "hello@algorithmo.de"
+  phone = "+49 211 94624337"
+  phoneHref = "+4921194624337"
+  street = "Haus-Endt-Str. 90"
+  city = "40593 Düsseldorf"
+  country = "Germany"
+
+[sitemap]
+  changeFreq = "monthly"

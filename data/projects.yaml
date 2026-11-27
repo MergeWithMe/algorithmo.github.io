@@ -1,0 +1,40 @@
+# Products shown on the home page, in order.
+# color / color2: the product's own brand colours, used for the glow behind its screenshot.
+# Screenshots live in assets/images/projects/<slug>.jpg (2880x1800, light theme where the site has one).
+
+- name: SignalHost
+  slug: signalhost
+  url: https://signalhost.io
+  domain: signalhost.io
+  summary: Hosted server-side tagging for Google Tag Manager. Your own containers on your own domain, live in minutes.
+  status: Live
+  color: "#3EE08F"
+  color2: "#16B47A"
+
+- name: usebecky
+  slug: usebecky
+  url: https://usebecky.com
+  domain: usebecky.com
+  summary: The ready-made backend for websites and apps. User accounts, a database, file storage, payments and emails in one project, hosted in Germany.
+  status: Live
+  color: "#FF6B1F"
+  color2: "#9C1F6E"
+
+- name: frontdoor.dev
+  slug: frontdoor
+  url: https://frontdoor.dev
+  domain: frontdoor.dev
+  summary: Websites on your Mac in one click. WordPress, Drupal, Laravel and more, with no Terminal and no setup. Share a site with a link when it's ready.
+  status: Coming soon for Mac
+  soon: true
+  color: "#8B6CFF"
+  color2: "#F0642D"
+
+- name: instababe
+  slug: instababe
+  url: https://instababe.io
+  domain: instababe.io
+  summary: An AI influencer studio. Claim an exclusive AI persona, generate on-brand photos and video, and schedule posts for TikTok, Instagram and YouTube.
+  status: Live
+  color: "#FF1F8F"
+  color2: "#B5179E"
