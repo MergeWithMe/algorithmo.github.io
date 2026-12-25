@@ -8,7 +8,7 @@ alt:
   label: "Deutsche Fassung"
 ---
 
-Last updated: 27 November 2026
+Last updated: 25 December 2026
 
 ## 1. An overview of data protection
 
@@ -141,7 +141,9 @@ On this website, server log files are recorded by our hosting provider GitHub (s
 
 ### Request by e-mail or telephone
 
-If you contact us by e-mail or telephone, your request, including all resulting personal data (name, request) will be stored and processed by us for the purpose of processing your request. We do not pass these data on without your consent.
+If you contact us by e-mail or telephone, your request, including all resulting personal data (name, request) will be stored and processed by us for the purpose of processing your request. We do not pass these data on without your consent, except to the provider of our e-mail mailbox named in the following paragraph.
+
+Our e-mail mailbox runs on Google Workspace. The provider is Google Cloud EMEA Limited, 70 Sir John Rogerson’s Quay, Dublin 2, Ireland. If you send us an e-mail, it is received and stored there. Access from or transfer to the USA (Google LLC) cannot be ruled out. The European Commission’s standard contractual clauses apply to this; Google LLC is also certified under the EU-US Data Privacy Framework (DPF).
 
 These data are processed on the basis of Art. 6(1)(b) GDPR if your inquiry is related to the fulfillment of a contract or is required for the performance of pre-contractual measures. In all other cases, the data are processed on the basis of our legitimate interest in the effective handling of inquiries submitted to us (Art. 6(1)(f) GDPR) or on the basis of your consent (Art. 6(1)(a) GDPR) if it has been obtained; the consent can be revoked at any time.
 

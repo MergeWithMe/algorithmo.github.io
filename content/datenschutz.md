@@ -8,7 +8,7 @@ alt:
   label: "English version"
 ---
 
-Zuletzt aktualisiert: 27. November 2026
+Zuletzt aktualisiert: 25. Dezember 2026
 
 ## 1. Datenschutz auf einen Blick
 
@@ -141,7 +141,9 @@ Auf dieser Website werden die Server-Log-Dateien von unserem Hoster GitHub erfas
 
 ### Anfrage per E-Mail oder Telefon
 
-Wenn Sie uns per E-Mail oder Telefon kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+Wenn Sie uns per E-Mail oder Telefon kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter; ausgenommen ist der im folgenden Absatz genannte Anbieter unseres E-Mail-Postfachs.
+
+Unser E-Mail-Postfach wird über Google Workspace betrieben. Anbieter ist die Google Cloud EMEA Limited, 70 Sir John Rogerson’s Quay, Dublin 2, Irland. Wenn Sie uns eine E-Mail schreiben, wird diese dort empfangen und gespeichert. Ein Zugriff aus den USA oder eine Übermittlung dorthin (Google LLC) kann nicht ausgeschlossen werden. Hierfür gelten die Standardvertragsklauseln der EU-Kommission; die Google LLC ist zudem nach dem „EU-US Data Privacy Framework“ (DPF) zertifiziert.
 
 Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde; die Einwilligung ist jederzeit widerrufbar.
 
